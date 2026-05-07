@@ -1,0 +1,30 @@
+# Gradle
+.gradle/
+build/
+!**/src/**/build/
+
+# Local config (machine-specific paths, SDK location)
+local.properties
+
+# IDE
+.idea/
+*.iml
+.vscode/
+*.swp
+*.swo
+
+# Android
+captures/
+.externalNativeBuild/
+.cxx/
+
+# OS
+.DS_Store
+Thumbs.db
+
+# Keystore (never commit signing keys)
+*.jks
+*.keystore
+
+# Logs
+*.log

@@ -1,0 +1,42 @@
+<resources>
+    <string name="app_name">Diary App</string>
+
+    <!-- Tab titles -->
+    <string name="tab_select_date">Select Date</string>
+    <string name="tab_write_entry">Write Entry</string>
+    <string name="tab_view_entries">View Entries</string>
+
+    <!-- Date Selection tab -->
+    <string name="date_instruction">Choose a date for your diary entry</string>
+    <string name="btn_proceed">Proceed to Write Entry</string>
+
+    <!--Write Entry tab -->
+    <string name="date_label">Date:</string>
+    <string name="entry_hint">Write your thoughts here...</string>
+    <string name="btn_clear">Clear</string>
+    <string name="btn_save">Save Entry</string>
+    <string name="toast_entry_saved">Entry saved successfully</string>
+    <string name="toast_entry_empty">Please write something first</string>
+
+    <!-- View Entries tab -->
+    <string name="no_entries_message">No diary entries yet. Start writing!</string>
+    <string name="entries_title">Your Diary Entries</string>
+
+    <!-- Menu options -->
+    <string name="menu_edit">Edit Entry</string>
+    <string name="menu_delete">Delete Entry</string>
+
+    <!-- Photo feature strings -->
+    <string name="btn_add_photo">Add Photo</string>
+    <string name="btn_remove_photo">Remove Photo</string>
+    <string name="photo_added">Photo added</string>
+    <string name="permission_denied">Permission denied. Cannot access photos.</string>
+
+    <!-- Favorites feature strings -->
+    <string name="menu_pin">Pin Entry</string>
+    <string name="menu_unpin">Unpin Entry</string>
+    <string name="pinned_section">PINNED ENTRIES</string>
+    <string name="all_entries_section">ALL ENTRIES</string>
+    <string name="entry_pinned">Entry pinned</string>
+    <string name="entry_unpinned">Entry unpinned</string>
+</resources>

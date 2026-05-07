@@ -1,0 +1,22 @@
+<?xml version="1.0" encoding="utf-8"?>
+<menu xmlns:android="http://schemas.android.com/apk/res/android">
+
+    <!-- Pin/Unpin option-->
+    <item
+        android:id="@+id/menu_pin"
+        android:title="@string/menu_pin"
+        android:icon="@android:drawable/btn_star_big_on" />
+
+    <!-- Edit option -->
+    <item
+        android:id="@+id/menu_edit"
+        android:title="@string/menu_edit"
+        android:icon="@android:drawable/ic_menu_edit" />
+
+    <!-- Delete option -->
+    <item
+        android:id="@+id/menu_delete"
+        android:title="@string/menu_delete"
+        android:icon="@android:drawable/ic_menu_delete" />
+
+</menu>

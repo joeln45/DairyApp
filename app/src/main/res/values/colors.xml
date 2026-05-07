@@ -1,0 +1,20 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <!-- Blue theme app-->
+    <color name="primary_dark_blue">#2C3E50</color>
+    <color name="secondary_blue">#3498DB</color>
+    <color name="background_light">#ECF0F1</color>
+    <color name="accent_red">#E74C3C</color>
+
+    <!-- Supporting colors -->
+    <color name="white">#FFFFFF</color>
+    <color name="black">#000000</color>
+    <color name="text_dark">#2C3E50</color>
+    <color name="text_light">#7F8C8D</color>
+    <color name="card_background">#FFFFFF</color>
+
+    <!-- differnt status colors -->
+    <color name="success_green">#27AE60</color>
+    <color name="warning_orange">#F39C12</color>
+
+</resources>
