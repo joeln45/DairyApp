@@ -1,0 +1,15 @@
+<?xml version="1.0" encoding="utf-8"?>
+<menu xmlns:android="http://schemas.android.com/apk/res/android">
+    <item
+        android:id="@+id/nav_write"
+        android:icon="@drawable/ic_nav_write"
+        android:title="@string/nav_write" />
+    <item
+        android:id="@+id/nav_browse"
+        android:icon="@drawable/ic_nav_browse"
+        android:title="@string/nav_browse" />
+    <item
+        android:id="@+id/nav_heatmap"
+        android:icon="@drawable/ic_nav_heatmap"
+        android:title="@string/nav_heatmap" />
+</menu>

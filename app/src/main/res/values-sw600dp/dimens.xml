@@ -1,0 +1,16 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <!--
+      Tablet overrides. Phones use the default dimens.xml values inline in
+      the layouts (16dp side margins, full-width content). On tablets the
+      content stretches awkwardly across the screen, so we cap it: wider
+      side margins and a max content width that keeps text at a readable
+      line length (≈70 chars).
+    -->
+
+    <!-- Side margin for the entry input form and around entry cards. -->
+    <dimen name="page_horizontal_margin">48dp</dimen>
+
+    <!-- Max width for body-text containers on tablet. ~70 char line length. -->
+    <dimen name="content_max_width">680dp</dimen>
+</resources>

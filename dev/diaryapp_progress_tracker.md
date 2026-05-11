@@ -24,35 +24,35 @@ Last updated: 2026-05-07
 | Write LICENSE                                     | Done        | 2026-05-07 |
 | Write README.md                                   | Done        | 2026-05-07 |
 | Generate dev/ planning docs                       | Done        | 2026-05-07 |
-| Initial commit                                    | In progress |            |
+| Initial commit                                    | Done        | 2026-05-07 |
 | Run installDebug on phone, verify launch          | Not started |            |
-| Enable view binding                               | Not started |            |
-| Add Room dependencies and entity                  | Not started |            |
-| Write DiaryEntryDao                               | Not started |            |
-| Write DiaryDatabase + TypeConverters              | Not started |            |
-| Write DiaryRepository                             | Not started |            |
-| Write EntryInputViewModel                         | Not started |            |
-| Write ViewEntriesViewModel                        | Not started |            |
-| One-shot SharedPrefs to Room migration            | Not started |            |
-| Refactor ViewEntriesFragment to RecyclerView      | Not started |            |
-| Create DiaryEntryAdapter (ListAdapter + DiffUtil) | Not started |            |
-| Delete DiaryStorage.kt                            | Not started |            |
-| Add test dependencies                             | Not started |            |
-| DiaryRepositoryTest                               | Not started |            |
-| EntryInputViewModelTest                           | Not started |            |
-| ViewEntriesViewModelTest                          | Not started |            |
-| DiaryDaoTest (instrumented)                       | Not started |            |
-| EntryFlowSmokeTest (Espresso)                     | Not started |            |
-| Add Mood enum and tag support to schema           | Not started |            |
-| Filter chips in ViewEntriesFragment               | Not started |            |
-| DailyReminderWorker + scheduling                  | Not started |            |
-| BiometricGate + MainActivity wiring               | Not started |            |
-| HeatmapFragment + HeatmapAdapter                  | Not started |            |
-| HeatmapViewModel                                  | Not started |            |
-| GitHub Actions workflow                           | Not started |            |
+| Enable view binding                               | Done        | 2026-05-07 |
+| Add Room dependencies and entity                  | Done        | 2026-05-07 |
+| Write DiaryEntryDao                               | Done        | 2026-05-07 |
+| Write DiaryDatabase + TypeConverters              | Done        | 2026-05-07 |
+| Write DiaryRepository                             | Done        | 2026-05-07 |
+| Write EntryInputViewModel                         | Done        | 2026-05-07 |
+| Write ViewEntriesViewModel                        | Done        | 2026-05-07 |
+| One-shot SharedPrefs to Room migration            | Done        | 2026-05-07 |
+| Refactor ViewEntriesFragment to RecyclerView      | Done        | 2026-05-07 |
+| Create DiaryEntryAdapter (ListAdapter + DiffUtil) | Done        | 2026-05-07 |
+| Delete DiaryStorage.kt                            | Done        | 2026-05-07 |
+| Add test dependencies                             | Done        | 2026-05-07 |
+| DiaryRepositoryTest                               | Done        | 2026-05-07 |
+| EntryInputViewModelTest                           | Done        | 2026-05-07 |
+| ViewEntriesViewModelTest                          | Done        | 2026-05-07 |
+| DiaryDaoTest (instrumented)                       | Done        | 2026-05-07 |
+| EntryFlowSmokeTest (Espresso)                     | Done        | 2026-05-07 |
+| Add Mood enum and tag support to schema           | Done        | 2026-05-08 |
+| Filter chips in ViewEntriesFragment               | Done        | 2026-05-08 |
+| DailyReminderWorker + scheduling                  | Done        | 2026-05-08 |
+| BiometricGate + MainActivity wiring               | Done        | 2026-05-08 |
+| HeatmapFragment + HeatmapAdapter                  | Done        | 2026-05-08 |
+| HeatmapViewModel                                  | Done        | 2026-05-08 |
+| GitHub Actions workflow                           | Done        | 2026-05-08 |
 | Take screenshots on phone                         | Not started |            |
 | Embed screenshots in README                       | Not started |            |
-| Write FUTURE.md                                   | Not started |            |
+| Write FUTURE.md                                   | Done        | 2026-05-08 |
 | Manual git push to GitHub                         | Not started |            |
 
 ## Status legend

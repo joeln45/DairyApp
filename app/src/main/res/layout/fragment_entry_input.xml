@@ -1,189 +1,198 @@
 <?xml version="1.0" encoding="utf-8"?>
-<androidx.constraintlayout.widget.ConstraintLayout
+<LinearLayout
     xmlns:android="http://schemas.android.com/apk/res/android"
     xmlns:app="http://schemas.android.com/apk/res-auto"
+    xmlns:tools="http://schemas.android.com/tools"
     android:layout_width="match_parent"
     android:layout_height="match_parent"
-    android:background="@color/background_light"
-    android:padding="24dp">
+    android:orientation="vertical"
+    android:background="?android:attr/colorBackground">
 
-    <!-- Date display card -->
-    <androidx.cardview.widget.CardView
-        android:id="@+id/dateCard"
-        android:layout_width="match_parent"
-        android:layout_height="wrap_content"
-        android:layout_marginTop="16dp"
-        app:cardCornerRadius="12dp"
-        app:cardElevation="6dp"
-        app:cardBackgroundColor="@color/secondary_blue"
-        app:layout_constraintTop_toTopOf="parent"
-        app:layout_constraintStart_toStartOf="parent"
-        app:layout_constraintEnd_toEndOf="parent">
-
-        <TextView
-            android:id="@+id/tvSelectedDate"
-            android:layout_width="match_parent"
-            android:layout_height="wrap_content"
-            android:text="Date: Not selected"
-            android:textSize="18sp"
-            android:textColor="@color/white"
-            android:textStyle="bold"
-            android:padding="16dp"
-            android:gravity="center" />
-
-    </androidx.cardview.widget.CardView>
-
-    <!-- Photo preview card (hidden by default) -->
-    <androidx.cardview.widget.CardView
-        android:id="@+id/photoCard"
-        android:layout_width="match_parent"
-        android:layout_height="200dp"
-        android:layout_marginTop="16dp"
-        app:cardCornerRadius="12dp"
-        app:cardElevation="6dp"
-        app:cardBackgroundColor="@color/white"
-        android:visibility="gone"
-        app:layout_constraintTop_toBottomOf="@id/dateCard"
-        app:layout_constraintStart_toStartOf="parent"
-        app:layout_constraintEnd_toEndOf="parent">
-
-        <ImageView
-            android:id="@+id/ivSelectedPhoto"
-            android:layout_width="match_parent"
-            android:layout_height="wrap_content"
-            android:adjustViewBounds="true"
-            android:maxHeight="300dp"
-            android:scaleType="fitCenter"
-            android:contentDescription="Selected photo preview" />
-
-    </androidx.cardview.widget.CardView>
-
-    <!-- Entry input card -->
-    <androidx.cardview.widget.CardView
-        android:id="@+id/entryCard"
+    <!-- Scrollable form content takes all the room above the sticky bar -->
+    <androidx.core.widget.NestedScrollView
+        android:id="@+id/scrollContent"
         android:layout_width="match_parent"
         android:layout_height="0dp"
-        android:layout_marginTop="16dp"
-        android:layout_marginBottom="16dp"
-        app:cardCornerRadius="16dp"
-        app:cardElevation="8dp"
-        app:cardBackgroundColor="@color/white"
-        app:layout_constraintTop_toBottomOf="@id/photoCard"
-        app:layout_constraintBottom_toTopOf="@id/photoButtonsLayout"
-        app:layout_constraintStart_toStartOf="parent"
-        app:layout_constraintEnd_toEndOf="parent">
+        android:layout_weight="1"
+        android:fillViewport="true"
+        android:clipToPadding="false"
+        android:paddingBottom="8dp">
 
-        <ScrollView
+        <LinearLayout
             android:layout_width="match_parent"
-            android:layout_height="match_parent"
-            android:padding="16dp">
+            android:layout_height="wrap_content"
+            android:orientation="vertical"
+            android:paddingHorizontal="@dimen/page_horizontal_margin"
+            android:paddingVertical="16dp">
 
-            <EditText
-                android:id="@+id/etEntryContent"
+            <!-- Date pill -->
+            <com.google.android.material.card.MaterialCardView
                 android:layout_width="match_parent"
                 android:layout_height="wrap_content"
+                app:cardCornerRadius="20dp"
+                app:cardElevation="0dp"
+                app:strokeWidth="0dp"
+                app:cardBackgroundColor="?attr/colorPrimaryContainer">
+
+                <TextView
+                    android:id="@+id/tvSelectedDate"
+                    android:layout_width="match_parent"
+                    android:layout_height="wrap_content"
+                    android:padding="14dp"
+                    android:gravity="center"
+                    android:textSize="16sp"
+                    android:textStyle="bold"
+                    android:textColor="?attr/colorOnPrimaryContainer"
+                    android:background="?attr/selectableItemBackground"
+                    tools:text="📅  08 May 2026  ⌄" />
+            </com.google.android.material.card.MaterialCardView>
+
+            <!-- Mood -->
+            <TextView
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:layout_marginTop="20dp"
+                android:text="@string/mood_label"
+                android:textSize="13sp"
+                android:textStyle="bold"
+                android:textAllCaps="true"
+                android:textColor="?attr/colorOnSurfaceVariant" />
+
+            <HorizontalScrollView
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:layout_marginTop="6dp"
+                android:scrollbars="none">
+
+                <com.google.android.material.chip.ChipGroup
+                    android:id="@+id/moodChipGroup"
+                    android:layout_width="wrap_content"
+                    android:layout_height="wrap_content"
+                    app:singleLine="true"
+                    app:singleSelection="true" />
+            </HorizontalScrollView>
+
+            <!-- Tags -->
+            <com.google.android.material.textfield.TextInputLayout
+                android:id="@+id/tagsLayout"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:layout_marginTop="16dp"
+                android:hint="@string/tags_hint"
+                style="@style/Widget.Material3.TextInputLayout.OutlinedBox">
+
+                <com.google.android.material.textfield.TextInputEditText
+                    android:id="@+id/etTags"
+                    android:layout_width="match_parent"
+                    android:layout_height="wrap_content"
+                    android:inputType="text"
+                    android:maxLines="1" />
+            </com.google.android.material.textfield.TextInputLayout>
+
+            <!-- Photo preview -->
+            <com.google.android.material.card.MaterialCardView
+                android:id="@+id/photoCard"
+                android:layout_width="match_parent"
+                android:layout_height="200dp"
+                android:layout_marginTop="16dp"
+                android:visibility="gone"
+                app:cardCornerRadius="16dp"
+                app:cardElevation="0dp">
+
+                <ImageView
+                    android:id="@+id/ivSelectedPhoto"
+                    android:layout_width="match_parent"
+                    android:layout_height="match_parent"
+                    android:scaleType="centerCrop"
+                    android:contentDescription="Selected photo preview" />
+            </com.google.android.material.card.MaterialCardView>
+
+            <!-- Entry text -->
+            <com.google.android.material.textfield.TextInputLayout
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:layout_marginTop="16dp"
                 android:hint="@string/entry_hint"
-                android:textSize="16sp"
-                android:textColor="@color/text_dark"
-                android:textColorHint="@color/text_light"
-                android:background="@android:color/transparent"
-                android:gravity="top|start"
-                android:minLines="10"
-                android:inputType="textMultiLine|textCapSentences"
-                android:padding="8dp" />
+                style="@style/Widget.Material3.TextInputLayout.OutlinedBox">
 
-        </ScrollView>
+                <com.google.android.material.textfield.TextInputEditText
+                    android:id="@+id/etEntryContent"
+                    android:layout_width="match_parent"
+                    android:layout_height="wrap_content"
+                    android:gravity="top|start"
+                    android:inputType="textMultiLine|textCapSentences"
+                    android:minLines="6"
+                    android:maxLines="14" />
+            </com.google.android.material.textfield.TextInputLayout>
 
-    </androidx.cardview.widget.CardView>
+            <!-- Photo actions: Add + Remove side-by-side. Remove is hidden until a photo is picked. -->
+            <LinearLayout
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:orientation="horizontal"
+                android:layout_marginTop="16dp"
+                android:weightSum="2">
 
-    <!-- Photo buttons layout -->
-    <LinearLayout
-        android:id="@+id/photoButtonsLayout"
+                <com.google.android.material.button.MaterialButton
+                    android:id="@+id/btnAddPhoto"
+                    style="@style/Widget.Material3.Button.TonalButton.Icon"
+                    android:layout_width="0dp"
+                    android:layout_height="52dp"
+                    android:layout_weight="1"
+                    android:layout_marginEnd="8dp"
+                    android:text="@string/btn_add_photo"
+                    app:cornerRadius="16dp"
+                    app:icon="@android:drawable/ic_menu_camera" />
+
+                <com.google.android.material.button.MaterialButton
+                    android:id="@+id/btnRemovePhoto"
+                    style="@style/Widget.Material3.Button.OutlinedButton.Icon"
+                    android:layout_width="0dp"
+                    android:layout_height="52dp"
+                    android:layout_weight="1"
+                    android:text="@string/btn_remove_photo"
+                    android:visibility="gone"
+                    app:cornerRadius="16dp"
+                    app:icon="@android:drawable/ic_menu_close_clear_cancel" />
+            </LinearLayout>
+        </LinearLayout>
+    </androidx.core.widget.NestedScrollView>
+
+    <!-- Sticky bottom action bar — always visible regardless of scroll -->
+    <com.google.android.material.divider.MaterialDivider
         android:layout_width="match_parent"
-        android:layout_height="wrap_content"
-        android:orientation="horizontal"
-        android:weightSum="2"
-        android:layout_marginBottom="8dp"
-        app:layout_constraintBottom_toTopOf="@id/buttonLayout"
-        app:layout_constraintStart_toStartOf="parent"
-        app:layout_constraintEnd_toEndOf="parent">
+        android:layout_height="1dp" />
 
-        <!-- Add photo button -->
-        <com.google.android.material.button.MaterialButton
-            android:id="@+id/btnAddPhoto"
-            android:layout_width="0dp"
-            android:layout_height="56dp"
-            android:layout_weight="1"
-            android:layout_marginEnd="8dp"
-            android:text="@string/btn_add_photo"
-            android:textSize="16sp"
-            android:textColor="@color/white"
-            app:cornerRadius="12dp"
-            app:backgroundTint="@color/secondary_blue"
-            app:icon="@android:drawable/ic_menu_camera"
-            app:iconGravity="start" />
-
-        <!-- Remove photo button -->
-        <com.google.android.material.button.MaterialButton
-            android:id="@+id/btnRemovePhoto"
-            android:layout_width="0dp"
-            android:layout_height="56dp"
-            android:layout_weight="1"
-            android:layout_marginStart="8dp"
-            android:text="@string/btn_remove_photo"
-            android:textSize="16sp"
-            android:textColor="@color/text_dark"
-            android:visibility="gone"
-            app:cornerRadius="12dp"
-            app:backgroundTint="@color/background_light"
-            app:strokeColor="@color/text_light"
-            app:strokeWidth="2dp"
-            style="@style/Widget.Material3.Button.OutlinedButton" />
-
-    </LinearLayout>
-
-    <!-- Save/Clear buttons layout -->
     <LinearLayout
         android:id="@+id/buttonLayout"
         android:layout_width="match_parent"
         android:layout_height="wrap_content"
         android:orientation="horizontal"
-        android:weightSum="2"
-        app:layout_constraintBottom_toBottomOf="parent"
-        app:layout_constraintStart_toStartOf="parent"
-        app:layout_constraintEnd_toEndOf="parent">
+        android:weightSum="3"
+        android:paddingHorizontal="@dimen/page_horizontal_margin"
+        android:paddingVertical="12dp"
+        android:background="?android:attr/colorBackground">
 
-        <!-- Clear button -->
         <com.google.android.material.button.MaterialButton
             android:id="@+id/btnClear"
+            style="@style/Widget.Material3.Button.OutlinedButton"
             android:layout_width="0dp"
             android:layout_height="56dp"
             android:layout_weight="1"
             android:layout_marginEnd="8dp"
             android:text="@string/btn_clear"
-            android:textSize="16sp"
-            android:textColor="@color/text_dark"
-            app:cornerRadius="12dp"
-            app:backgroundTint="@color/background_light"
-            app:strokeColor="@color/text_light"
-            app:strokeWidth="2dp"
-            style="@style/Widget.Material3.Button.OutlinedButton" />
+            app:cornerRadius="16dp" />
 
-        <!-- Save button -->
         <com.google.android.material.button.MaterialButton
             android:id="@+id/btnSave"
+            style="@style/Widget.Material3.Button.Icon"
             android:layout_width="0dp"
             android:layout_height="56dp"
-            android:layout_weight="1"
-            android:layout_marginStart="8dp"
+            android:layout_weight="2"
             android:text="@string/btn_save"
             android:textSize="16sp"
-            android:textColor="@color/white"
-            app:cornerRadius="12dp"
-            app:backgroundTint="@color/accent_red"
-            app:icon="@android:drawable/ic_menu_save"
-            app:iconGravity="start" />
-
+            app:cornerRadius="16dp"
+            app:icon="@android:drawable/ic_menu_save" />
     </LinearLayout>
 
-</androidx.constraintlayout.widget.ConstraintLayout>
+</LinearLayout>

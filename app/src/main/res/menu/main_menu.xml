@@ -1,0 +1,13 @@
+<?xml version="1.0" encoding="utf-8"?>
+<menu xmlns:android="http://schemas.android.com/apk/res/android">
+    <item
+        android:id="@+id/action_toggle_reminder"
+        android:title="@string/menu_toggle_reminder"
+        android:checkable="true"
+        android:showAsAction="never" />
+    <item
+        android:id="@+id/action_toggle_biometric"
+        android:title="@string/menu_toggle_biometric"
+        android:checkable="true"
+        android:showAsAction="never" />
+</menu>

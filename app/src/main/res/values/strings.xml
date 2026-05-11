@@ -8,7 +8,7 @@
 
     <!-- Date Selection tab -->
     <string name="date_instruction">Choose a date for your diary entry</string>
-    <string name="btn_proceed">Proceed to Write Entry</string>
+    <string name="btn_proceed">Continue</string>
 
     <!--Write Entry tab -->
     <string name="date_label">Date:</string>
@@ -39,4 +39,39 @@
     <string name="all_entries_section">ALL ENTRIES</string>
     <string name="entry_pinned">Entry pinned</string>
     <string name="entry_unpinned">Entry unpinned</string>
+
+    <!-- Mood and tags -->
+    <string name="mood_label">Mood</string>
+    <string name="tags_label">Tags</string>
+    <string name="tags_hint">Tags (comma separated)</string>
+    <string name="filter_label">Filter</string>
+    <string name="filter_all">All</string>
+
+    <!-- Bottom navigation labels -->
+    <string name="nav_write">Write</string>
+    <string name="nav_browse">Browse</string>
+    <string name="nav_heatmap">Stats</string>
+    <string name="fab_new_entry">New entry</string>
+    <string name="change_date">Change date</string>
+
+    <!-- Tab 4: heatmap -->
+    <string name="tab_heatmap">Heatmap</string>
+    <string name="heatmap_title">Writing Activity</string>
+    <string name="heatmap_subtitle">Your last 12 weeks</string>
+
+    <!-- Reminder -->
+    <string name="menu_toggle_reminder">Daily reminder</string>
+    <string name="reminder_enabled">Daily reminder enabled (9pm)</string>
+    <string name="reminder_disabled">Daily reminder disabled</string>
+    <string name="reminder_title">Diary check-in</string>
+    <string name="reminder_text">How was your day? Take a minute to write it down.</string>
+
+    <!-- Biometric -->
+    <string name="menu_toggle_biometric">Lock app</string>
+    <string name="biometric_enabled">App lock enabled</string>
+    <string name="biometric_disabled">App lock disabled</string>
+    <string name="biometric_unavailable">Biometric not available on this device</string>
+    <string name="biometric_prompt_title">Unlock DiaryApp</string>
+    <string name="biometric_prompt_subtitle">Use your fingerprint or device PIN</string>
+    <string name="biometric_prompt_negative">Cancel</string>
 </resources>

@@ -1,0 +1,10 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <!--
+      Phone defaults. Tablet overrides live in values-sw600dp/dimens.xml.
+      content_max_width is "no cap" on phones — they're never wider than
+      readable line length anyway.
+    -->
+    <dimen name="page_horizontal_margin">16dp</dimen>
+    <dimen name="content_max_width">10000dp</dimen>
+</resources>

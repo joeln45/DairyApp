@@ -1,13 +1,20 @@
 package android.cs.stir.ac.uk.diaryapp.models
 
+import androidx.room.Entity
+import androidx.room.PrimaryKey
+
 /**
- * Data class to represent a single diary entry
- * This is like a blueprint for what information i used for each diary entry
+ * A single diary entry — both the Room @Entity and the domain model.
  */
+@Entity(tableName = "diary_entries")
 data class DiaryEntry(
-    val date: String,      // date of entry
-    val content: String,   // text content
-    val timestamp: Long = System.currentTimeMillis(),  // When it was created (for sorting)
-    val photoUri: String? = null,  // URI path to attached photo
-    val isFavorite: Boolean = false  // Whether entry is pinned/favorited
+    @PrimaryKey(autoGenerate = true)
+    val id: Long = 0,
+    val date: String,
+    val content: String,
+    val timestamp: Long = System.currentTimeMillis(),
+    val photoUri: String? = null,
+    val isFavorite: Boolean = false,
+    val mood: Mood? = null,
+    val tags: List<String> = emptyList()
 )
